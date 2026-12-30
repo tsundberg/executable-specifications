@@ -18,7 +18,7 @@ public final class WordCountSteps implements StepDefinitions<WordCountSteps.Cont
                 }
         );
 
-        steps.sensor("has {int} words", (Context context, Integer expected) -> {
+        steps.sensor("has {int} word(s)", (Context context, Integer expected) -> {
                     String sentence = context.sentence();
                     WordCount wordCount = new WordCount();
 
