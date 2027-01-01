@@ -1,4 +1,4 @@
-    package se.thinkcode;
+package se.thinkcode;
 
 public class LeapYear {
     public int daysIn(int year) {
