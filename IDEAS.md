@@ -3,6 +3,47 @@
 Things I might write about. I don't promise anything. When I decide to do one of them, I move it to the plan in the
 [README](./README.md).
 
+## Blog post to write: leap year
+
+The code is done, it's in [leap-year](./leap-year). The blog post isn't written yet. This is what I want to remember when
+I write it.
+
+**What it's about:** a table where each row is an example. Everything else is the same as in the word count post, so link
+to it instead of explaining the parts again.
+
+**A possible opening:** how many days are there in a year? It sounds easy, but Excel gets 1900 wrong.
+
+**What to explain:**
+
+- The sentence above the table mentions both column names, `year` and `days`. That is why each row becomes an example.
+- There is no stimulus. Nothing has to be prepared, the sensor gets a row and returns the answer.
+- Each row forces a new rule. 2023 is satisfied with `return 365;`, 2024 needs the 4 rule, 1900 the 100 rule and 2000 the
+  400 rule. Show the code after each row.
+- A failing row is easy to find: `line 10: expected "366", got "365"`.
+
+**What can go wrong:** remove the row for 2000 and the build still passes, with three tests instead of four. `varar.lock`
+only knows about the sentence above the table. This is the "word or words" of this post.
+
+**A question somebody will ask:** why not use `java.time.Year.of(year).length()`? In real code I would. It gives the same
+answer for all four rows.
+
+**Details that make it more fun:**
+
+- **30 February 1712.** Sweden was going to move slowly from the Julian to the Gregorian calendar by skipping the leap
+  days from 1700 to 1740. We skipped the one in 1700, and then had leap days in 1704 and 1708 anyway. Now we had a
+  calendar of our own, that no other country used. We gave up and went back by adding an extra day in 1712. It was already
+  a leap year, so February got 30 days and the year got 367. In 1753 we did it in one step, and 17 February was followed
+  by 1 March. The sources don't agree on why 1704 and 1708 went wrong. Read more about the
+  [Swedish calendar][3].
+- **Does our specification handle 1712?** No, it says 366, and so does `java.time.Year`. Should it? That depends on who
+  is asking, and in which country. It's a good question to ask before writing any code, and it leads to the post about
+  where the examples come from.
+- **Excel thinks that 1900 was a leap year.** Lotus 1-2-3 did, and Excel had to be compatible with it. Microsoft knows
+  about it and [explains why they don't fix it][4]. Our third row would have found it.
+
+**A possible ending:** a table is good when the rule is the same and only the values change. Next is the shopping cart,
+where the order of things matters and a table doesn't help.
+
 ## Examples
 
 | Example                       | What it shows                                                |
@@ -47,8 +88,6 @@ Things I might write about. I don't promise anything. When I decide to do one of
 
 ## Notes for the planned examples
 
-- **Leap year:** the code is done. Tell the story about 30 February in the post, not in the code. Sweden had one in 1712,
-  so that year had 367 days. Mention that `varar.lock` doesn't notice if a row is removed from the table.
 - **Cash machine:** the machine has one €50 note and three €20 notes, and Anna withdraws €60. If you start with the
   largest note, you can't pay the last €10. Three €20 notes work.
 - **Cash machine with a database:** I want to use JDBI. I haven't decided on the database. Embedded H2 is easy to run,
@@ -64,3 +103,5 @@ Things I might write about. I don't promise anything. When I decide to do one of
 
 [1]: https://www.thinkcode.se/blog/2017/12/20/finding-the-unknown-unknown
 [2]: https://varar.dev/how-to/compare-images/
+[3]: https://en.wikipedia.org/wiki/Swedish_calendar
+[4]: https://learn.microsoft.com/en-us/office/troubleshoot/excel/wrongly-assumes-1900-is-leap-year
