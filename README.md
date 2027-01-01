@@ -33,8 +33,8 @@ These are the examples I plan to write next, in this order:
 | 2 | Leap year                    | A table where each row is an example                        |
 | 3 | Shopping cart                | Several stimuli that build up state                         |
 | 4 | Shopping cart with prices    | A custom parameter, `{money}`                               |
-| 5 | Bank account                 | An expected failure, an overdraft                           |
-| 6 | Bank account with a database | The same specification, in process and out of process       |
+| 5 | Cash machine                 | An expected failure, an amount the machine can't pay out    |
+| 6 | Cash machine with a database | The same specification, in process and out of process       |
 | 7 | Paying for the shopping cart | A handrolled stub that replaces an external payment service |
 | 8 | Shopping cart over HTTP      | A Javalin backend with a database, at its own level         |
 | 9 | Shopping cart in the browser | A React front end, verified with Playwright                 |
