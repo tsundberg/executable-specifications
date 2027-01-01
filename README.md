@@ -20,9 +20,10 @@ should fail.
 
 ## Examples
 
-| # | Example                    | Concept                            | Blog post                                                     |
-|---|----------------------------|------------------------------------|---------------------------------------------------------------|
-| 1 | [Word count](./word-count) | Stimulus, sensor and inline values | [Executable specifications, the simplest possible example][1] |
+| # | Example                    | Concept                              | Blog post                                                     |
+|---|----------------------------|--------------------------------------|---------------------------------------------------------------|
+| 1 | [Word count](./word-count) | Stimulus, sensor and inline values   | [Executable specifications, the simplest possible example][1] |
+| 2 | [Leap year](./leap-year)   | A table where each row is an example | Planned                                                       |
 
 ## Planned
 
@@ -30,7 +31,6 @@ These are the examples I plan to write next, in this order:
 
 | # | Example                      | Concept                                                     |
 |---|------------------------------|-------------------------------------------------------------|
-| 2 | Leap year                    | A table where each row is an example                        |
 | 3 | Shopping cart                | Several stimuli that build up state                         |
 | 4 | Shopping cart with prices    | A custom parameter, `{money}`                               |
 | 5 | Cash machine                 | An expected failure, an amount the machine can't pay out    |

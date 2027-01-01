@@ -47,7 +47,8 @@ Things I might write about. I don't promise anything. When I decide to do one of
 
 ## Notes for the planned examples
 
-- **Leap year:** Sweden had a 30 February in 1712. It would be a fun surprise at the end.
+- **Leap year:** the code is done. Tell the story about 30 February in the post, not in the code. Sweden had one in 1712,
+  so that year had 367 days. Mention that `varar.lock` doesn't notice if a row is removed from the table.
 - **Cash machine:** the machine has one €50 note and three €20 notes, and Anna withdraws €60. If you start with the
   largest note, you can't pay the last €10. Three €20 notes work.
 - **Cash machine with a database:** I want to use JDBI. I haven't decided on the database. Embedded H2 is easy to run,
